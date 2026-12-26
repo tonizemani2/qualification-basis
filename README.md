@@ -39,7 +39,7 @@ Release 1, the open forecast and audit record for Project Red, scored every
 month: https://github.com/tonizemani2/forecast-audit
 (DOI [10.5281/zenodo.24396505](https://doi.org/10.5281/zenodo.24396505)).
 
-Zemanium: https://zemanium.com
+Noumena Energy (formerly Zemanium): https://noumenaenergy.com
 
 ## Citation
 
